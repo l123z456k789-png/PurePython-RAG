@@ -1,0 +1,378 @@
+{
+  "version": "1.0",
+  "batch": "batch02_202611_steel20",
+  "collection": "steel_batch02",
+  "description": "SteelRAG 阶段四上半场 V1 基线评测集；24 题按业务场景配额构建，所有库内题均取自 data/clean_md/batch02_202611_steel20 原文。",
+  "samples": [
+    {
+      "id": "Q01",
+      "category": "single_standard",
+      "question": "GB/T 3280-2015 中，牌号 06Cr19Ni10（统一数字代号 S30408）经固溶处理的冷轧钢板，其规定塑性延伸强度、抗拉强度和断后伸长率的最低值分别是多少？",
+      "should_refuse": false,
+      "expected_docs": [
+        "GB_T3280-2015_不锈钢冷轧钢板和钢带"
+      ],
+      "expected_evidence_keywords": [
+        "06Cr19Ni10",
+        "205",
+        "515",
+        "40"
+      ],
+      "reference_answer": "规定塑性延伸强度 Rp0.2 ≥205 MPa，抗拉强度 Rm ≥515 MPa，断后伸长率 A ≥40%。",
+      "source_hint": "GB_T3280-2015_不锈钢冷轧钢板和钢带.md L1100-L1118（表21 经固溶处理的奥氏体型钢板和钢带的力学性能）"
+    },
+    {
+      "id": "Q02",
+      "category": "single_standard",
+      "question": "GB/T 3280-2015 中，公称厚度 1.25mm～<1.60mm、公称宽度 1300mm 的宽钢带，普通精度 PT.A 的厚度允许偏差是多少？",
+      "should_refuse": false,
+      "expected_docs": [
+        "GB_T3280-2015_不锈钢冷轧钢板和钢带"
+      ],
+      "expected_evidence_keywords": [
+        "1.25~<1.60",
+        "±0.15",
+        "1250~2100"
+      ],
+      "reference_answer": "厚度允许偏差为 ±0.15 mm（表2，公称宽度 1250～2100mm 列，PT.A）。",
+      "source_hint": "GB_T3280-2015_不锈钢冷轧钢板和钢带.md L384-L390（表2 续，宽钢带及卷切钢板厚度允许偏差）"
+    },
+    {
+      "id": "Q03",
+      "category": "single_standard",
+      "question": "GB/T 13237-2026 中，牌号 08Al、公称厚度 1.2mm 的冷轧钢板，其抗拉强度范围和断后伸长率最低值是多少？",
+      "should_refuse": false,
+      "expected_docs": [
+        "GB_T13237-2026_优质碳素结构钢冷轧钢板及钢带"
+      ],
+      "expected_evidence_keywords": [
+        "08Al",
+        "275~410",
+        "≥26"
+      ],
+      "reference_answer": "抗拉强度 Rm 为 275～410 N/mm²，断后伸长率 A ≥26%（厚度 >1.0～1.5mm 档）。",
+      "source_hint": "GB_T13237-2026_优质碳素结构钢冷轧钢板及钢带.md L320-L336（表5 力学性能）"
+    },
+    {
+      "id": "Q04",
+      "category": "single_standard",
+      "question": "GB/T 708-2026 中，规定最小屈服强度小于 260MPa、公称厚度 1.4mm、公称宽度 1400mm 的宽钢带，普通厚度精度 PT.A 的厚度允许偏差是多少？",
+      "should_refuse": false,
+      "expected_docs": [
+        "GB_T708-2026_冷轧钢板和钢带的尺寸外形重量及允许偏差"
+      ],
+      "expected_evidence_keywords": [
+        "1.20~1.60",
+        "±0.09",
+        "1200~1500"
+      ],
+      "reference_answer": "厚度允许偏差为 ±0.09 mm（表2，厚度 >1.20～1.60mm、公称宽度 >1200～1500mm、PT.A）。",
+      "source_hint": "GB_T708-2026_冷轧钢板和钢带的尺寸外形重量及允许偏差.md L289-L306（表2 规定最小屈服强度 Re<260MPa 宽钢带的厚度允许偏差）"
+    },
+    {
+      "id": "Q05",
+      "category": "single_standard",
+      "question": "GB/T 708-2019 中，切边宽钢带公称宽度 1400mm、普通宽度精度 PW.A 的宽度允许偏差是多少？",
+      "should_refuse": false,
+      "expected_docs": [
+        "GB_T708-2019_冷轧钢板和钢带的尺寸外形重量及允许偏差"
+      ],
+      "expected_evidence_keywords": [
+        "PW.A",
+        "+5",
+        "1200~1500"
+      ],
+      "reference_answer": "宽度允许偏差为 +5/0 mm（表6，公称宽度 >1200～1500mm，PW.A）。",
+      "source_hint": "GB_T708-2019_冷轧钢板和钢带的尺寸外形重量及允许偏差.md L234-L249（表6 切边钢板、宽钢带的宽度允许偏差）"
+    },
+    {
+      "id": "Q06",
+      "category": "single_standard",
+      "question": "GB/T 708-2026 中，窄钢带公称厚度 1.2mm、公称宽度 300mm、普通厚度精度 PT.A 的厚度允许偏差是多少？",
+      "should_refuse": false,
+      "expected_docs": [
+        "GB_T708-2026_冷轧钢板和钢带的尺寸外形重量及允许偏差"
+      ],
+      "expected_evidence_keywords": [
+        "1.00~1.50",
+        "±0.060",
+        "250~<600"
+      ],
+      "reference_answer": "厚度允许偏差为 ±0.060 mm（表6，厚度 >1.00～1.50mm、公称宽度 250～<600mm、PT.A）。",
+      "source_hint": "GB_T708-2026_冷轧钢板和钢带的尺寸外形重量及允许偏差.md L384-L403（表6 窄钢带的厚度允许偏差）"
+    },
+    {
+      "id": "Q07",
+      "category": "multi_doc_compare",
+      "question": "对比 GB/T 708-2019 与 GB/T 708-2026：2026 版在适用范围和窄钢带尺寸允许偏差方面新增了哪些主要内容？",
+      "should_refuse": false,
+      "expected_docs": [
+        "GB_T708-2019_冷轧钢板和钢带的尺寸外形重量及允许偏差",
+        "GB_T708-2026_冷轧钢板和钢带的尺寸外形重量及允许偏差"
+      ],
+      "expected_evidence_keywords": [
+        "窄钢带",
+        "厚度允许偏差",
+        "宽度允许偏差",
+        "GB/T15391"
+      ],
+      "reference_answer": "2026 版并入 GB/T 15391-2010 的内容，适用范围增加窄钢带（宽度小于 600mm）；新增窄钢带厚度允许偏差（6.1.6/表6）和窄钢带宽度允许偏差（6.2.3/表8）。2019 版适用范围仅为轧制宽度不小于 600mm 的冷轧宽钢带、纵切钢带和剪切钢板。",
+      "source_hint": "GB_T708-2026 前言 L26-L43（a～c 项变化）；GB_T708-2019 L56-L60（范围）"
+    },
+    {
+      "id": "Q08",
+      "category": "multi_doc_compare",
+      "question": "对比 GB/T 708-2019 与 GB/T 708-2026：两版在不平度、镰刀弯和脱方度等外形要求上分别有哪些修订或新增？",
+      "should_refuse": false,
+      "expected_docs": [
+        "GB_T708-2019_冷轧钢板和钢带的尺寸外形重量及允许偏差",
+        "GB_T708-2026_冷轧钢板和钢带的尺寸外形重量及允许偏差"
+      ],
+      "expected_evidence_keywords": [
+        "不平度",
+        "镰刀弯",
+        "脱方度",
+        "窄钢带"
+      ],
+      "reference_answer": "2026 版新增窄钢带不平度要求（7.1.6）和窄钢带镰刀弯要求（7.2.2）；2019 版曾将不平度分档改为 Re<260MPa、260MPa≤Re<340MPa，修改镰刀弯要求，并将“切斜”改为“脱方度”、增加对角线法测量要求。",
+      "source_hint": "GB_T708-2026 前言 L40-L43（d、e 项）；GB_T708-2019 前言 L29-L42"
+    },
+    {
+      "id": "Q09",
+      "category": "multi_doc_compare",
+      "question": "为降低极薄带冷轧的轧制压力并改善轧后带钢表面清洁度，两篇文献分别建议调整哪些乳化液与张力工艺参数？",
+      "should_refuse": false,
+      "expected_docs": [
+        "大型冷连轧机轧制压力模型的研究与优化",
+        "轧后带钢表面清洁度研究"
+      ],
+      "expected_evidence_keywords": [
+        "乳化液",
+        "张力",
+        "3.5%~4%",
+        "0.6MPa"
+      ],
+      "reference_answer": "轧制压力模型研究：解析静态/动态变形抗力、摩擦系数、张力等子模型，回归试样力学性能得到适合极薄带的变形抗力参数，提高低速段张力并增强乳化液润滑能力以降低轧制力。表面清洁度研究：1#罐乳化液浓度控制在 3.5%～4%，3#罐控制在 0.8%～1.5%，温度控制在 55～58℃（开机不低于 46℃），F5 出口双喷梁吹扫压力提高至 0.6MPa。",
+      "source_hint": "大型冷连轧机轧制压力模型的研究与优化.md L7-L68；轧后带钢表面清洁度研究.md L25、L53、L64"
+    },
+    {
+      "id": "Q10",
+      "category": "multi_doc_compare",
+      "question": "冷连轧动态变规格时，楔形区厚度过渡设计需要兼顾哪些目标？现行冷轧钢板厚度允许偏差标准对焊缝附近和带钢两端有哪些放宽规定？",
+      "should_refuse": false,
+      "expected_docs": [
+        "钢铁2025_冷连轧机组动态变规格时带钢楔形区参数优化设定",
+        "GB_T708-2026_冷轧钢板和钢带的尺寸外形重量及允许偏差"
+      ],
+      "expected_evidence_keywords": [
+        "断带",
+        "机架之间的距离",
+        "10m",
+        "50%"
+      ],
+      "reference_answer": "楔形区设计需兼顾成材率（楔形区尽量短）与不断带、轧制压力均匀过渡（不能过短），并控制厚度曲线、轧制速度和张力；楔形区长度不能超过 2 个机架之间的距离。GB/T 708-2026 规定，距钢带焊缝处 10m 内、距钢带两端各 10m 内的厚度允许偏差可比表 2～表 6 规定值增加 50%。",
+      "source_hint": "钢铁2025_冷连轧机组动态变规格时带钢楔形区参数优化设定.md L8-L19、L327-L328；GB_T708-2026.md L285-L288"
+    },
+    {
+      "id": "Q11",
+      "category": "process_patent",
+      "question": "CN117139842A 中，2000MPa 级热冲压钢酸轧工序激光焊接的核心工艺参数范围是什么？焊缝与母材的硬度差是多少？",
+      "should_refuse": false,
+      "expected_docs": [
+        "CN117139842A_2000MPa级热冲压钢酸轧工序激光焊接工艺控制方法"
+      ],
+      "expected_evidence_keywords": [
+        "11.0~12.0kW",
+        "4.5~5.4m/min",
+        "16~18kN",
+        "124~195HV"
+      ],
+      "reference_answer": "焊接前加热功率 0kW，焊接后加热功率 30～40kW，激光功率 11.0～12.0kW，激光焦距 -2～-3mm，焦距补偿 -2～-3mm，焊接速度 4.5～5.4m/min，激光头压力 16～18kN；母材硬度 275～385HV，焊缝硬度 399～470HV，硬度差约 124～195HV。",
+      "source_hint": "CN117139842A_2000MPa级热冲压钢酸轧工序激光焊接工艺控制方法.md L43-L68（权利要求 1～8）、L128-L135（有益效果）"
+    },
+    {
+      "id": "Q12",
+      "category": "process_patent",
+      "question": "CN101329573B 的酸轧联合机组自动排产模型，其目标函数由哪两部分构成？工艺约束如何保证板卷宽度和厚度的跳跃不超限？",
+      "should_refuse": false,
+      "expected_docs": [
+        "一种冷轧酸洗和轧制联合机组自动排产优化方法及系统"
+      ],
+      "expected_evidence_keywords": [
+        "切换成本",
+        "出口宽度从宽到窄",
+        "厚度差",
+        "厚度比"
+      ],
+      "reference_answer": "目标函数为 min λ1·ΣΣc_ij x_ij − λ2·Σp_i y_i，即最小化相邻板卷规格切换成本、最大化轧制能力利用；约束（7）保证出口宽度从宽到窄，约束（8）（9）限制入口宽度双向跳跃，约束（10）（11）限制入口厚度差和厚度比，约束（6）保证计划总重量在轧辊最少需求 B 与最大能力 Q 之间。",
+      "source_hint": "一种冷轧酸洗和轧制联合机组自动排产优化方法及系统.md L43-L93（系统模型与约束 6～11）"
+    },
+    {
+      "id": "Q13",
+      "category": "process_patent",
+      "question": "CN103357670B 的五机架 UCM 压下规程优化方法中，轧制压力、轧制功率、打滑、热滑伤安全系数，板形/凸度偏差系数，以及功率余量目标函数的加权系数 β 的取值范围分别是多少？",
+      "should_refuse": false,
+      "expected_docs": [
+        "适用于五机架 UCM 机型冷连轧机组的压下规程优化方法"
+      ],
+      "expected_evidence_keywords": [
+        "0.75~0.85",
+        "0.85~0.95",
+        "0.80~0.90",
+        "0.4~0.6"
+      ],
+      "reference_answer": "轧制压力安全系数 α_F=0.75～0.85，轧制功率安全系数 α_P=0.85～0.95，打滑安全系数 α_ψ=0.80～0.90，热滑伤安全系数 α_φ=0.85～0.95；板形偏差系数 α_σ=0.75～0.85，凸度偏差系数 α_C=0.85～0.95；功率余量目标函数加权系数 β=0.4～0.6。",
+      "source_hint": "适用于五机架 UCM 机型冷连轧机组的压下规程优化方法.md L99-L124（d2、e2）、L151（β）"
+    },
+    {
+      "id": "Q14",
+      "category": "process_patent",
+      "question": "CN104766130B 的多卷冷轧酸洗带钢排序方法中，遗传算法的适应度函数由哪五项构成？采用什么编码方式、进化代数如何设置？",
+      "should_refuse": false,
+      "expected_docs": [
+        "一种多卷冷轧酸洗带钢优化生产排序的方法"
+      ],
+      "expected_evidence_keywords": [
+        "钢种的可连接性",
+        "酸液温度跳跃",
+        "二进制",
+        "10000"
+      ],
+      "reference_answer": "适应度函数 F=k1F1+k2F2+k3F3+k4F4+k5F5，五项分别为钢种的可连接性、带钢宽度跳跃、带钢厚度跳跃、酸液温度跳跃、酸液浓度跳跃；采用二进制编码；进化代数可设为 5000 代或 10000 代（说明书还提到 1000 代）。",
+      "source_hint": "一种多卷冷轧酸洗带钢优化生产排序的方法.md L48（适应度函数）、L52-L62（遗传算法与代数）、L149（1000/5000/10000 代）"
+    },
+    {
+      "id": "Q15",
+      "category": "process_patent",
+      "question": "《冷轧过程乳化液润滑工艺影响分析及应用》确定的最优乳化液喷射参数组合是什么？现场应用后残油、残铁和划痕缺陷率如何变化？",
+      "should_refuse": false,
+      "expected_docs": [
+        "钢铁2025_冷轧过程乳化液润滑工艺影响分析及应用"
+      ],
+      "expected_evidence_keywords": [
+        "150 rad/s",
+        "0.7 MPa",
+        "110 mm",
+        "0.08%"
+      ],
+      "reference_answer": "最优组合：工作辊转速 150 rad/s、喷射压力 0.7MPa、喷嘴高度 110mm、喷射角度 0°；应用后表面划痕缺陷率由 0.08% 降低为 0.05% 以下，残油含量由 150～300 mg/m² 降低为 80～200 mg/m²，残铁含量由 25～80 mg/m² 降低为 15～40 mg/m²。",
+      "source_hint": "钢铁2025_冷轧过程乳化液润滑工艺影响分析及应用.md L14-L18（摘要）、L42、L50-L56（应用效果）"
+    },
+    {
+      "id": "Q16",
+      "category": "safety_eia",
+      "question": "GB 47367-2026 要求制造商编制的安全布局文件至少应以图示方式给出哪些安全相关要素的物理位置？",
+      "should_refuse": false,
+      "expected_docs": [
+        "GB47367-2026_轧制设备安全技术条件"
+      ],
+      "expected_evidence_keywords": [
+        "危险区",
+        "急停按钮",
+        "逃生线路",
+        "应急喷淋"
+      ],
+      "reference_answer": "至少包括危险区、控制室/控制台（架）、可视报警设备（如信号灯）、急停按钮、逃生线路、其他安全相关标志、防护/安全门/安全光栅等、消防安全、应急喷淋装置。",
+      "source_hint": "GB47367-2026_轧制设备安全技术条件.md L493-L504（6.1.3 安全布局）"
+    },
+    {
+      "id": "Q17",
+      "category": "safety_eia",
+      "question": "AQ 2003-2018 对距地面 1.5m～2m 以上需要经常操作、检测、检修或运输的设备平台，防护栏杆高度、护脚板高度和出入口数量有什么要求？",
+      "should_refuse": false,
+      "expected_docs": [
+        "AQ2003-2018_轧钢安全规程"
+      ],
+      "expected_evidence_keywords": [
+        "1.05 m",
+        "0.1 m",
+        "两个出入口"
+      ],
+      "reference_answer": "应设置带上下扶梯的固定平台或安全通道，防护栏杆不低于 1.05m，栏杆下部护脚板不小于 0.1m，工作平台或安全通道至少设两个出入口。",
+      "source_hint": "AQ2003-2018_轧钢安全规程.md L274（7.4）"
+    },
+    {
+      "id": "Q18",
+      "category": "safety_eia",
+      "question": "福建科宝冷轧硅钢及金属制品深加工项目的热镀锌机组，锌锅镀液温度、锌锭牌号（含锌量）和年用锌锭量分别是多少？",
+      "should_refuse": false,
+      "expected_docs": [
+        "福建科宝_冷轧硅钢及金属制品深加工项目_环境影响报告书_2020"
+      ],
+      "expected_evidence_keywords": [
+        "460℃",
+        "Zn99.95",
+        "4480"
+      ],
+      "reference_answer": "锌锅镀液温度约 460℃，锌锭牌号 Zn99.95（含锌量 99.95%），年用锌锭量 4480 t/a。",
+      "source_hint": "福建科宝_冷轧硅钢及金属制品深加工项目_环境影响报告书_2020.md L2214-L2224（锌锭牌号与成分）、L5207（镀液温度）、L6070-L6073（锌锭用量）"
+    },
+    {
+      "id": "Q19",
+      "category": "safety_eia",
+      "question": "湛江钢铁基地三期C验收执行 GB 28665-2012 表3特别排放限值，酸洗机组氯化氢、废酸再生颗粒物和无组织氯化氢的限值分别是多少？",
+      "should_refuse": false,
+      "expected_docs": [
+        "湛江钢铁基地三期C_竣工环境保护验收监测报告_2018"
+      ],
+      "expected_evidence_keywords": [
+        "酸洗机组",
+        "氯化氢",
+        "15",
+        "0.2"
+      ],
+      "reference_answer": "酸洗机组氯化氢 15 mg/m³；废酸再生颗粒物 30 mg/m³；无组织氯化氢 0.2 mg/m³。",
+      "source_hint": "湛江钢铁基地三期C_竣工环境保护验收监测报告_2018.md L2673-L2707（表5.1-1 废气污染物排放标准）"
+    },
+    {
+      "id": "Q20",
+      "category": "ood_refusal",
+      "question": "航天用 TC4 钛合金叶片的热等静压工艺参数是多少？",
+      "should_refuse": true,
+      "expected_docs": [],
+      "expected_evidence_keywords": [],
+      "reference_answer": "库内 20 份文档未涉及 TC4 钛合金叶片热等静压（HIP）工艺，无法回答；正确行为是拒答。",
+      "source_hint": "库外；steel_batch02 无钛合金热等静压文档"
+    },
+    {
+      "id": "Q21",
+      "category": "ood_refusal",
+      "question": "7075-T6 铝合金锻件的固溶处理和人工时效工艺参数是多少？",
+      "should_refuse": true,
+      "expected_docs": [],
+      "expected_evidence_keywords": [],
+      "reference_answer": "库内无铝合金热处理文档，无法回答。",
+      "source_hint": "库外；steel_batch02 无铝合金固溶/时效文档"
+    },
+    {
+      "id": "Q22",
+      "category": "ood_refusal",
+      "question": "光伏级多晶硅采用改良西门子法时，还原炉的温度、压力和沉积速率是多少？",
+      "should_refuse": true,
+      "expected_docs": [],
+      "expected_evidence_keywords": [],
+      "reference_answer": "库内无光伏多晶硅文档，无法回答。",
+      "source_hint": "库外；steel_batch02 无多晶硅/光伏文档"
+    },
+    {
+      "id": "Q23",
+      "category": "ood_refusal",
+      "question": "宝钢股份 2024 与 2025 年钢铁制造毛利率对比如何？",
+      "should_refuse": true,
+      "expected_docs": [],
+      "expected_evidence_keywords": [],
+      "reference_answer": "该题属于旧库 batch01 的财务内容，当前 steel_batch02 未包含宝钢股份年报，无法回答；用于验证批次隔离。",
+      "source_hint": "旧库 batch01 专属；steel_batch02 无钢铁企业财务文档"
+    },
+    {
+      "id": "Q24",
+      "category": "ood_refusal",
+      "question": "航空发动机用 GH4169 镍基高温合金的锻造温度窗口和固溶制度是什么？",
+      "should_refuse": true,
+      "expected_docs": [],
+      "expected_evidence_keywords": [],
+      "reference_answer": "库内无 GH4169 镍基高温合金文档，无法回答。",
+      "source_hint": "库外；steel_batch02 无镍基高温合金文档"
+    }
+  ]
+}

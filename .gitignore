@@ -1,0 +1,59 @@
+# ===== secrets / local config =====
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# ===== Python =====
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ===== local runtime data =====
+.tmp/
+data/chroma/
+data/raw_pdf/
+data/raw_md/
+data/clean_md/
+data/quarantine_md/
+data/SteelRAG_data/
+data/reports/
+# Streamlit permanent uploads (session-only uploads never touch disk)
+data/uploads/
+
+# ===== copyright-sensitive source documents =====
+# Never track real standards / patents / papers / EIA reports, in any location.
+*.pdf
+*.doc
+*.docx
+
+# ===== generated reports containing source excerpts / debug traces =====
+# Keep only curated, aggregate reports; all console/debug/diagnostic exports stay local.
+# Per-question eval reports contain verbatim 180-char source previews -> excluded.
+reports/*.log
+reports/*.txt
+reports/v1_run_report.md
+reports/*.json
+reports/eval_*.md
+!reports/batch02_build_report.json
+
+# ===== internal agent notes =====
+docs/superpowers/
+
+# ===== the only data directory that is safe to publish =====
+!data/sample_md/
+!data/sample_md/**
+
+# ===== OS / editor =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

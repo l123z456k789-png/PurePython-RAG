@@ -1,0 +1,6 @@
+# SteelRAG runtime dependencies (Python 3.10+)
+openai>=1.40.0,<3.0.0
+chromadb>=1.0.0,<2.0.0
+python-dotenv>=1.0.0,<2.0.0
+rich>=13.7.0,<15.0.0
+streamlit>=1.57.0,<2.0.0
