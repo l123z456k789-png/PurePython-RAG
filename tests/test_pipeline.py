@@ -20,10 +20,15 @@ class ResolveMdDirTests(unittest.TestCase):
         self.assertEqual(resolve_md_dir("   "), config.RAW_MD_DIR)
 
     def test_relative_path_is_resolved_from_project_root(self):
-        target = resolve_md_dir("data/raw_md/batch02_202611_steel20")
-        expected = (config.PROJECT_ROOT / "data/raw_md/batch02_202611_steel20").resolve()
-        self.assertTrue(target.is_absolute())
-        self.assertEqual(target, expected)
+        # CI 是干净检出，data/raw_md/ 被 .gitignore 排除；用项目内临时目录验证相对路径解析。
+        temp_parent = config.PROJECT_ROOT / ".tmp"
+        temp_parent.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=temp_parent) as tmp:
+            relative = Path(tmp).relative_to(config.PROJECT_ROOT).as_posix()
+            target = resolve_md_dir(relative)
+            expected = Path(tmp).resolve()
+            self.assertTrue(target.is_absolute())
+            self.assertEqual(target, expected)
 
     def test_missing_directory_raises_file_not_found(self):
         with self.assertRaises(FileNotFoundError):

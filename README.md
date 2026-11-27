@@ -1,5 +1,9 @@
 # SteelRAG
 
+[![Tests](https://github.com/l123z456k789-png/PurePython-RAG/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/l123z456k789-png/PurePython-RAG/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
+
 **100% 原生 Python、零重框架的通用轻量 RAG 参考架构**
 
 离线建库与在线问答解耦 · 手写 BM25 + 向量 RRF 混合检索 · Cross-Encoder 精排防霸榜 · 双层置信度门控 · 基于 SHA-256 的文档级热更新 · 会话级临时外挂文档联合问答
